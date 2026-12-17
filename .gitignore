@@ -1,0 +1,13 @@
+# データベース接続情報
+db-config.php
+
+# 回答データ
+data/
+
+# BASIC認証情報
+.htpasswd
+
+# テスト・エラー確認用ファイル
+db-test.php
+access-test.php
+db-error.php
